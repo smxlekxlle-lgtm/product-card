@@ -1,0 +1,77 @@
+
+/* =========basic-settings========= */
+    :root
+    {
+        --card: #ff5ccb;
+        --contrast: #a3c5ff;
+        --title: #ffdbed;
+    }
+    *,*::before, *::after
+    {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    html
+    {
+        font-size: 6.25%;
+        /* width: 6.25%; */
+        min-height: 6.25%;
+    }
+    body
+    {
+        min-height: 100dvh;
+        background: linear-gradient(var(), var(), top);
+    }
+    main
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* padding: 24rem; */
+    }
+    /* ======card====== */
+    .card-container
+    {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    .product-card
+    {
+        background-color: var(--card);
+        /* width: 712px;
+        height: 164px; */
+        overflow: hidden;
+    }
+    /*he's the container of p-comp */
+    .product-card .wrap 
+    {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    /* =======card-component======== */
+    .product-card img
+    {
+        width: 50rem;
+        aspect-ratio: 1/1;
+    }
+    .product-card h3 
+    {
+        color: var();
+        font-size: clamp();
+    }
+    .product-card p 
+    {
+        color: var();
+        font-size: clamp();
+    }
+@media (max-widt: 768px) {
+    .product-card .wrap
+    {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+}
